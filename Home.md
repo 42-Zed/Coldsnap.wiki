@@ -2,7 +2,9 @@
 
 ## About Coldsnap: 
 
-The Coldsnap project was produced by California State University Fullerton students for Project 1 fulfillment in William McCarthy's CS-349 (Section 1) course. Early development of the project aimed at creating a website for users to be able to post images of food related items and comment on other posts. See https://github.com/42-Zed/FEEDback for prior functionality commits and aesthetics. The transition was made to Coldsnap after the addition of chat functions on dynamically added images became too bothersome to implement. Instead of users posting images to other users, we instead pivoted to a Photobucket-esque type of application with a winter themed aesthetic. Users may create a Firebase authenticated account and upload images of their choosing onto a Firestore database that's tied to their unique account. A sort of "gallery" view was implemented to view the images stored in the database with iteration buttons to cycle through the array of images. At the time of writing, however, no functionality was added to retrieve the images from the database. 
+The Coldsnap project was produced by California State University Fullerton students for Project 1 fulfillment in William McCarthy's CS-349 (Section 1) course. Early development of the project aimed at creating a website for users to be able to post images of food related items and comment on other posts. See https://github.com/42-Zed/FEEDback for prior functionality commits and aesthetics.
+  
+The transition was made to Coldsnap after the addition of chat functions on dynamically added images became too bothersome to implement. Instead of users posting images to other users, we instead pivoted to a Photobucket-esque type of application with a winter themed aesthetic. Users may create a Firebase authenticated account and upload images of their choosing onto a Firestore database that's tied to their unique account. A sort of "gallery" view was implemented to view the images stored in the database with iteration buttons to cycle through the array of images. At the time of writing, however, no functionality was added to retrieve the images from the database. 
 
 ---
 
