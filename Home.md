@@ -31,7 +31,8 @@ The transition was made to Coldsnap after the addition of chat functions on dyna
 
 ### Kalena
 
-<img src="https://github.com/42-Zed/Coldsnap/blob/main/authors/kalena.jpg" width="500" length="500">  
+<img src="https://github.com/42-Zed/Coldsnap/blob/main/authors/kalena.jpg" width="400" length="400">  
+
 - Graduating Fall 2022
 - Enjoys reading, line dancing and Cookie Run Kingdom.
 
