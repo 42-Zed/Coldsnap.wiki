@@ -15,7 +15,7 @@ The transition was made to Coldsnap after the addition of chat functions on dyna
 <img src="https://github.com/42-Zed/Coldsnap/blob/main/authors/Profile.jpg" height="500">
 
 - Graduating Spring 2023.
-- Enjoy stuffing myself at All-You-Can-Eat BBQ or Shabu Shabu, Boba, and pretending I'm good at Apex Legends.
+- Enjoy stuffing myself at AYC BBQ or Shabu Shabu, Boba, and pretending I'm good at Apex Legends.
 
 ---
 
