@@ -19,7 +19,7 @@ The transition was made to Coldsnap after the addition of chat functions on dyna
 <img src="https://github.com/42-Zed/Coldsnap/blob/main/authors/Drew-Requin.jpg" width="500" length="500">  
    
 - Graduating Fall of 2021.  
-- Full-time Ski Instructor at Mtn. High, CA.  
+- Full-time (Seasonal...) Ski Instructor at Mtn. High, CA.  
 - Enjoys beer, hockey, and Dark Souls.  
 
 ---
