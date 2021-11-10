@@ -39,7 +39,8 @@ The transition was made to Coldsnap after the addition of chat functions on dyna
 --- 
 
 ### Nhan
-
+Graduating Spring 2023
+Enjoy watching movie, music, and travel
 ---
 
 
